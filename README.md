@@ -80,9 +80,6 @@ python serve.py --no-open                :: 不自动打开浏览器
 ├── assets/
 │   ├── app.ico               # 应用图标（exe 图标）
 │   └── screenshot.jpg        # 界面截图
-├── dist/
-│   └── 本地HTML预览服务器.exe  # 打包好的单文件可执行程序
-├── FRP/                      # 运行时自动创建，放置你自己的 frpc.exe（已被 .gitignore 忽略）
 └── README.md
 ```
 
