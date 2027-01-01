@@ -108,3 +108,4 @@ python -m PyInstaller --noconfirm --clean --onefile --windowed ^
 
 - 本项目仅用于本地开发与预览场景，请勿用于未授权的网络访问。
 - 浏览器访问缓存已通过响应头禁用（`Cache-Control: no-store`），修改 HTML 后刷新即可看到最新内容。
+- 该仓库迁移至[PageServeRust](https://github.com/yangyichen2014/PageServeRust)。
